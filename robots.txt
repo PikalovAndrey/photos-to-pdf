@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pikalovandrey.github.io/photos-to-pdf/sitemap.xml
