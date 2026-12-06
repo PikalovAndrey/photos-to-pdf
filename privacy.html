@@ -20,13 +20,13 @@
 </header>
 <main class="wrap narrow doc">
 <h1>Privacy Policy</h1>
-<p>Effective date: 3 December 2026</p>
-<p>This policy covers the Android app <strong>Photos to PDF</strong> (<code>com.andriipikalov.photostopdf</code>) by Pikalov Andrii. It applies to app versions 4.1.0 and later.</p>
+<p>Effective date: 6 December 2026</p>
+<p>This policy covers the Android app <strong>Photos to PDF</strong> (<code>com.andriipikalov.photostopdf</code>) by Pikalov Andrii. It applies to app versions 4.1.0 and later. The optional usage statistics described below apply to version 4.3.0 and later.</p>
 <h2>Summary</h2>
 <ul>
 <li>Your photos and documents are processed on your device. The app never uploads them, and neither do the components it uses.
 </li>
-<li>There are no accounts, no ads and no analytics or tracking of our own. We (the developer) do not receive any data about you or your files.
+<li>There are no accounts and no ads. From version 4.3.0 the app can send us usage statistics, but only if you allow it. They never include your files, photos, file names or text. Without your permission we (the developer) do not receive any data about you or your files.
 </li>
 <li>One Google component (ML Kit, used for text recognition) automatically sends Google technical usage and performance data. It never sends your images or text. Google Play features in the app also talk to Google Play. Details are below.
 </li>
@@ -46,6 +46,22 @@
 <p>Your photos, documents and the text recognized in them are not sent to us, to Google or to any other server.</p>
 <p>The app stores the files you create in its own storage on your device. It also stores a list of recent files with their recognized text (used for search) and your app settings there. They stay until you delete them in the app, clear the app&#x27;s data or uninstall the app. If you have turned on Android backup for your Google account, Android may include this app data in your device backup. That backup is stored in your own Google account and is not available to us.</p>
 <p>Copies you share or save to other folders or apps are managed by you and by the apps you choose.</p>
+<h2 id="usage-statistics">Optional usage statistics (version 4.3.0 and later)</h2>
+<p>The app asks whether you want to share usage statistics. Nothing is sent until you tap &ldquo;Allow&rdquo;. You can turn it off at any time in About &rarr; &ldquo;Share usage statistics&rdquo;.</p>
+<p>If you allow it, the app sends:</p>
+<ul>
+<li>which features and screens you use, and whether conversions, scans, saving and sharing succeed, fail or are cancelled, with how long they took;</li>
+<li>sizes and counts in coarse ranges (for example &ldquo;2&ndash;5 pages&rdquo; or &ldquo;1&ndash;5 MB&rdquo;), never exact files;</li>
+<li>error codes (for example &ldquo;corrupt document&rdquo;), never error messages or file contents;</li>
+<li>settings you change, such as theme or app language, whether text recognition was used (yes or no), and whether you allowed the camera permission;</li>
+<li>app version, Android version, a coarse memory class of the device, whether the app runs on an emulator, and the device and app language (without region);</li>
+<li>a random identifier created by the app for this installation, a session identifier and the time of each event.</li>
+</ul>
+<p>It never sends your documents, photos or scans, recognized text, file names or folders, search text, names you type, your location, contacts, advertising or hardware identifiers, your device model or your time zone.</p>
+<p>The identifier is random and is not linked to your name or account, but it does link the statistics from one installation. This data is therefore pseudonymous, not anonymous.</p>
+<p>The statistics are processed for us by PostHog Inc. (<a href="https://posthog.com/privacy">posthog.com</a>) in its EU cloud. PostHog receives your IP address as part of the connection; it is discarded, not stored with the statistics and not used to work out your location. We use the statistics only to understand which features are used and to find and fix problems. We do not sell them, share them with anyone else or use them for advertising. Statistics are kept for up to one year.</p>
+<p>If you turn usage statistics off, the app stops sending immediately and deletes any statistics still waiting on your device. To have statistics that were already sent deleted, email us the ID shown under &ldquo;Share usage statistics&rdquo; in About; we delete them within 30 days. If you turn statistics on again later, the app creates a new identifier.</p>
+<p>Legal basis (EEA and UK): your consent.</p>
 <h2>Data sent automatically by Google components</h2>
 <ul>
 <li><strong>Google ML Kit (text recognition).</strong> The text recognition model is built into the app and runs on your device. Your images and the recognized text are not sent to Google.
@@ -87,7 +103,7 @@
 </li>
 <li><strong>Photos and files.</strong> You choose images and documents with Android&#x27;s system picker. On Android 12 and older, the app may ask for permission to read storage to do this. Saving uses Android&#x27;s save/share dialogs and needs no extra permission.
 </li>
-<li><strong>Internet and network state.</strong> Used by the Google components described above. The app has no other network features and never uploads your files.
+<li><strong>Internet and network state.</strong> Used by the Google components described above and, only if you allow it, to send usage statistics. The app has no other network features and never uploads your files.
 </li>
 </ul>
 <h2>Children</h2>
@@ -98,10 +114,12 @@
 </li>
 <li>You can avoid the text recognition features if you do not want ML Kit&#x27;s usage data sent. The other features keep working.
 </li>
+<li>You can turn usage statistics on or off at any time in About.
+</li>
 <li>You can turn Android backup on or off in your device settings.
 </li>
 </ul>
-<p>We do not hold data about you that could be deleted or exported, except feedback emails you send us.</p>
+<p>If you allowed usage statistics, you can ask us to delete them (see <a href="#usage-statistics">Optional usage statistics</a>). Otherwise we do not hold data about you, except feedback emails you send us.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published at the same address with a new effective date.</p>
 <h2>Contact</h2>
